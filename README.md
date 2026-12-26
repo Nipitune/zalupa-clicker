@@ -2,6 +2,8 @@
 
 Автокликер для Windows в стиле Liquid Glass.
 
+![Окно кликера](screenshot.png)
+
 [Скачать последнюю версию](../../releases/latest/download/zalupa_clicker.exe)
 
 - От 1 до 35 кликов в секунду, рандомизация, дабл-клик и лимит кликов
